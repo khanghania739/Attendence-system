@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Student Registration & Attendance System</h1>
+
+
+<!-- Registration Form -->
+
+<div class="card">
+
+<h2>Student Registration</h2>
+
+<input type="text" id="name" placeholder="Student Name">
+
+<input type="text" id="roll" placeholder="Roll Number">
+
+<input type="email" id="email" placeholder="Email">
+
+<button onclick="registerStudent()">
+Register Student
+</button>
+
+</div>
+
+
+
+<!-- Attendance -->
+
+<div class="card">
+
+<h2>Mark Attendance</h2>
+
+<button onclick="markAttendance()">
+Mark Present
+</button>
+
+<p id="location"></p>
+
+</div>
+
+
+
+<!-- Attendance Page -->
+
+<div class="card">
+
+<h2>Student Attendance Page</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Roll No</th>
+<th>Status</th>
+<th>Coordinates</th>
+</tr>
+</thead>
+
+
+<tbody id="attendanceData">
+
+</tbody>
+
+
+</table>
+
+</div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
